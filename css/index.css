@@ -1,0 +1,424 @@
+:root {
+  --main-color: #cbfe1c;
+  --main-color-hover: #a4ce1a;
+  --dark-bg: #0b0e13;
+  --gray-color: #99a1af;
+  --border-color: #1e2939;
+  --main-font: "Chakra Petch", sans-serif;
+  --heading-font: "Days One", sans-serif;
+  --transition-main: 0.4s;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--main-font);
+  background-color: var(--dark-bg);
+}
+body::selection {
+  background-color: var(--main-color);
+  color: black;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+}
+h1 {
+  font-size: 3.625rem;
+}
+.text-lime-green {
+  color: var(--main-color);
+}
+.text-gray {
+  color: var(--gray-color);
+}
+.bg-dark-black {
+  background-color: var(--dark-bg);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.fs-12 {
+  font-size: 0.75rem;
+}
+.fs-18 {
+  font-size: 1.125rem;
+}
+.btn-lime-green {
+  background-color: var(--main-color);
+  overflow: hidden;
+  transition: all var(--transition-main);
+}
+.btn-lime-green:hover {
+  background-color: var(--main-color-hover);
+  color: black;
+}
+button.btn-lime-green span {
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.4);
+  filter: blur(5px);
+  transform: skewX(-20deg);
+  transition: 0.6s;
+}
+button.btn-lime-green:hover span {
+  left: 100%;
+}
+nav {
+  border-bottom: 2px solid var(--border-color);
+}
+header nav .navbar-nav .nav-item a,
+header .fa-bell,
+header .fa-message {
+  transition: all var(--transition-main);
+}
+header nav .navbar-nav .nav-item a:hover,
+header .fa-bell:hover,
+header .fa-message:hover {
+  color: var(--main-color) !important;
+}
+header nav .navbar-nav .nav-link.active {
+  color: var(--main-color) !important;
+}
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
+    url(../images/hero-bg-H6PoyNYD.jpg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.hero-section img {
+  height: 384px;
+  border: 5px solid transparent;
+  background: linear-gradient(to right, #0adf72, #bbfa34);
+}
+
+.hero-section .buttons .watch,
+.last-games .view {
+  border: 2px solid var(--main-color);
+  transition: all var(--transition-main);
+}
+.hero-section .buttons .watch:hover,
+.last-games .view:hover {
+  background-color: var(--main-color) !important;
+  color: black;
+}
+.hero-section .hero-badge {
+  left: -2%;
+  top: 85%;
+  border: 1px solid #364153;
+}
+.title h2 {
+  font-size: 3rem;
+}
+
+.title span.line::after,
+.title span.line::before {
+  content: " ";
+  width: 60px;
+  height: 2px;
+  filter: blur(0.05px);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0px 10px;
+}
+
+.title span.line::after {
+  left: 100%;
+  background: linear-gradient(to left, transparent, #cbfe1c);
+}
+
+.title span.line::before {
+  right: 100%;
+  background: linear-gradient(to right, transparent, #cbfe1c);
+}
+.last-games .layer {
+  opacity: 0;
+  background: linear-gradient(
+    to top,
+    rgba(153, 197, 32, 0.5),
+    rgba(0, 0, 0, 0.1)
+  );
+  transition: all var(--transition-main);
+}
+.last-games .layer span {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+.last-games .layer p {
+  font-size: 1.125rem;
+}
+.last-games .layer .top-content {
+  transform: translateY(-150%);
+  transition: all var(--transition-main);
+}
+.last-games .layer .bottom-content {
+  transform: translateY(180%);
+  transition: all var(--transition-main);
+}
+.last-games .image:hover .top-content,
+.last-games .image:hover .bottom-content {
+  transform: translateY(0);
+}
+.last-games .image:hover .layer {
+  opacity: 1;
+}
+.last-games .image img {
+  transition: all var(--transition-main);
+}
+.last-games .image {
+  border: 1px solid transparent;
+  transition: all var(--transition-main);
+}
+.last-games .image:hover img {
+  border: 1px solid #bbfa34;
+  transform: scale(1.09);
+}
+.last-games .image:hover {
+  border: 2px solid #bbfa34;
+}
+.last-games .control button {
+  width: 55px;
+  height: 55px;
+  transition: all var(--transition-main);
+}
+
+.last-games .control button span {
+  transition: all var(--transition-main);
+}
+
+.last-games .control button:hover span {
+  color: var(--main-color);
+}
+
+.last-games .control button:hover {
+  border: 2px solid var(--main-color) !important;
+}
+
+.we-do .card {
+  background-color: #1a1a1a;
+  border: 1px solid var(--border-color);
+  transition: all var(--transition-main);
+  height: 270px;
+}
+.we-do .card::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-right: 20px solid var(--main-color-hover);
+  transform: rotate(45deg);
+  position: absolute;
+  top: -45px;
+  left: 10px;
+  transition: all var(--transition-main);
+}
+.we-do .card:hover::after {
+  top: 5px;
+}
+.we-do .card::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  border-left: 20px solid var(--main-color-hover);
+  transform: rotate(45deg);
+  position: absolute;
+  bottom: -45px;
+  right: 10px;
+  transition: all var(--transition-main);
+}
+.we-do .card:hover::before {
+  bottom: 5px;
+}
+.we-do .card .icon {
+  background-color: #1e2939;
+  width: 60px;
+  height: 60px;
+  transition: all var(--transition-main);
+}
+.we-do .card .icon i {
+  transition: all var(--transition-main);
+}
+.we-do .card:hover {
+  border: 1px solid var(--main-color-hover);
+}
+.we-do .card:hover .icon {
+  background-color: var(--main-color-hover);
+}
+.we-do .card:hover .icon i {
+  color: black;
+}
+.we-do .first-part .image img {
+  height: 270px;
+}
+.we-do .first-part::after {
+  content: " ";
+  width: 60%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    black 0%,
+    var(--main-color) 15%,
+    black 100%
+  );
+  position: absolute;
+  bottom: -20px;
+  left: 20%;
+  box-shadow: 0 0 10px var(--main-color);
+}
+
+.we-do .second-part img {
+  width: 120px;
+}
+
+.logos-track {
+  animation: scroll 18s linear infinite;
+  width: max-content;
+}
+
+.reverse {
+  animation: scroll-Right 18s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translate(0);
+  }
+  100% {
+    transform: translate(-50%);
+  }
+}
+
+@keyframes scroll-Right {
+  0% {
+    transform: translate(-50%);
+  }
+  100% {
+    transform: translate(0%);
+  }
+}
+
+.radial-bg {
+  width: 1200px;
+  height: 350px;
+  border-radius: 50%;
+  z-index: -1;
+  background: radial-gradient(#97bd1a 0%, rgba(13, 110, 253, 0) 70%);
+}
+.our-member .image img {
+  filter: grayscale(100%);
+  transition: all var(--transition-main);
+}
+.our-member .content {
+  transform: translateY(8%);
+}
+
+.our-member .content .left-part span {
+  font-size: 0.875rem;
+}
+.our-member .member-card .layer {
+  background: rgba(0, 0, 0, 0.2);
+  transform: translateY(100%);
+  transition: all var(--transition-main);
+}
+.our-member .member-card:hover img {
+  filter: grayscale(0);
+}
+.our-member .member-card:hover .layer {
+  transform: translateY(0);
+}
+.our-member .member-card:hover span {
+  color: var(--main-color-hover);
+}
+.our-member .right-part span {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-size: 1.125rem;
+}
+.contact .card,
+.contact .form {
+  background-color: #1e2939;
+}
+.contact .icon span {
+  width: 65px;
+  height: 65px;
+  background-color: var(--main-color);
+}
+.contact .last-card {
+  background: linear-gradient(to right, #bafa36 55%, #29e171);
+}
+.contact .last-cardv h3,
+.contact .last-card p {
+  color: rgb(11, 14, 19);
+}
+.contact .last-card .icons span {
+  width: 50px;
+  height: 50px;
+  transition: all var(--transition-main);
+}
+.contact .last-card .icons span:hover {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+.contact .form-control:focus,
+.contact .form-select:focus {
+  border: 3px solid var(--main-color);
+  box-shadow: none;
+  background-color: #364153;
+  color: white;
+}
+.form-check-input:focus {
+  border:2px solid var(--main-color);
+  box-shadow: none;
+}
+.contact form input {
+  background-color: #364153;
+  border: 1px solid #4a5565;
+  color: white;
+}
+.contact form input::placeholder,
+.contact form textarea::placeholder {
+  color: rgb(241, 241, 241);
+}
+.contact form textarea {
+  background-color: #364153;
+  border: 1px solid #4a5565;
+  color: white;
+  resize: none;
+}
+.contact form select {
+  color: white;
+  background-color: #364153;
+}
+
+.contact form select option {
+  color: white;
+  background-color: #364153;
+}
+.contact form label {
+  font-size: 0.875rem;
+}
+
+.contact .last-part{
+ border-top: 1px solid white;
+ padding: 20px 0px;
+}
+
+footer a,
+footer .icons a i,
+footer .copy a {
+  transition: all var(--transition-main);
+}
+
+footer a:hover,
+footer .icons a i:hover,
+footer .copy a:hover {
+  color: var(--main-color);
+}
